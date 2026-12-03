@@ -21,3 +21,56 @@ def function_name():
     return value
 call a function using function_name()
 ```
+
+# types of function 
+
+1. user defined function
+2. pre defined function 
+
+# pass parameter or arguments in function
+```
+def display(fnm):
+    return fnm
+print(display("rishikesh"))
+
+```
+
+# how to call a function ? 
+1. call by values 
+2. call by reference 
+# how to access function scope ?
+1. access as local variable
+2. access as global variables
+
+# how to iterate function ? 
+
+```
+# employee data function iterate 
+
+def display():
+    employee={
+        "id":1001,
+        "name":"astha",
+        "age":26,
+        "departments":"IT",
+        "skills":["DA","DS","Python","SQL","Database","Machine learning","AI","Agentic AI","Generative AI"]
+        
+    }
+    print("===========print information=============")
+    print(employee)
+    print("===========print data types=============")
+    print(type(employee))
+    print("===========iterate dictionary=============")
+    for emp in employee:
+        print(emp)
+    print("===========iterate dictionary and print its values=============")
+    for emp in employee.values():
+        print(emp)
+    print("===========iterate dictionary and print its values and check its data types=============")
+    for emp in employee.values():
+            print(emp)
+            print(type(emp))
+        
+display()
+    
+```
