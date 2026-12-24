@@ -293,9 +293,7 @@ st.markdown(
 # OVERVIEW PAGE
 # ==========================================
 if page == "🏠 Overview":
-
     st.header("📌 Business Overview")
-
     st.write(
         "Track your weekly sales performance, revenue, "
         "expenses and overall business growth."
@@ -303,13 +301,11 @@ if page == "🏠 Overview":
 
     # KPI CARDS
     col1, col2, col3, col4 = st.columns(4)
-
     with col1:
         st.metric(
             "💰 Total Revenue",
             f"₹{total_revenue:,.2f}"
         )
-
     with col2:
         st.metric(
             "💸 Total Expenses",
@@ -341,7 +337,7 @@ if page == "🏠 Overview":
             df,
             names="Product",
             values="Revenue",
-            hole=0.55,
+            hole=0.4,
             title="Revenue by Product",
             color_discrete_sequence=px.colors.qualitative.Bold
         )
