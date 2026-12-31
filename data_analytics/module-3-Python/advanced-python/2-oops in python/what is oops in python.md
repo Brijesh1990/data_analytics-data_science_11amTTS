@@ -23,3 +23,12 @@
 - inheritance and encapsulation 
 - polymorphism and abstraction 
 
+
+# advantages of oops ?
+
+1. create a security
+2. create a data hiding process
+3. create a class and object based application 
+4. follow an oops structures 
+5. create some framework django | streamlit | kaggle etc by oops framwork
+
